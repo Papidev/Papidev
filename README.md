@@ -1,12 +1,12 @@
 # Hey, I'm Luca 👋
 
+ I'm a frontend developer who enjoys building things and figuring out how they should work along the way.
+
 🚀 I'm currently building **Mira**, an interactive atlas for discovering the art, history, and people behind places, starting with Rome. Explore the map, read short stories, and follow links to Wikipedia to dive deeper.
 
 👉 [**www.explorewithmira.app**](https://www.explorewithmira.app/)
 
-[![Mira's Rome map with a place preview and its Story open](https://raw.githubusercontent.com/Papidev/mira-explorer/main/public/rome-map-showcase-v0-28-sant-andrea.webp)](https://www.explorewithmira.app/)
-
- I'm a frontend developer who enjoys building things and figuring out how they should work along the way.
+<a href="https://www.explorewithmira.app/"><img src="https://raw.githubusercontent.com/Papidev/mira-explorer/main/public/rome-map-showcase-v0-28-sant-andrea.webp" alt="Mira's Rome map with a place preview and its Story open" width="420"></a>
 
  I mostly work with **TypeScript, React, Next.js, and Tailwind CSS**. I care about good UX, clear code, and shipping something that works before making it fancy.
 
