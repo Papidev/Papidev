@@ -2,13 +2,15 @@
 
  I'm a frontend developer who enjoys building things and figuring out how they should work along the way.
 
+ I mostly work with **TypeScript, React, Next.js, and Tailwind CSS**. I care about good UX, clear code, and shipping something that works before making it fancy.
+
+ As AI gets better at writing code, I'm focusing more on architecture and **Domain-Driven Design**. My goal is to get better at shaping systems, making good decisions, and giving coding agents the right direction — so we can complement each other instead of just generating more code.
+
 🚀 I'm currently building **Mira**, an interactive atlas for discovering the art, history, and people behind places, starting with Rome. Explore the map, read short stories, and follow links to Wikipedia to dive deeper.
 
 👉 [**www.explorewithmira.app**](https://www.explorewithmira.app/)
 
- I mostly work with **TypeScript, React, Next.js, and Tailwind CSS**. I care about good UX, clear code, and shipping something that works before making it fancy.
-
- As AI gets better at writing code, I'm focusing more on architecture and **Domain-Driven Design**. My goal is to get better at shaping systems, making good decisions, and giving coding agents the right direction — so we can complement each other instead of just generating more code.
+<a href="https://www.explorewithmira.app/"><img src="https://raw.githubusercontent.com/Papidev/mira-explorer/main/public/rome-map-showcase-v0-28-sant-andrea.webp" alt="Mira's Rome map with a place preview and its Story open" width="420"></a>
 
 🔍 Lately, I've been playing with:
 
